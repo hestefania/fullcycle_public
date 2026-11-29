@@ -212,9 +212,12 @@ Verifique se o PRD representa corretamente as informações discutidas, incluind
 
 ### Iterações
 
-Precisei corrigir o arquivo de PRD que tinham itens referente ao FDD como cenarios de testes por exemplo.
-Para o FDD a primeira versao tinha ficado muito superficial e fui complementando.
-     
+Abaixo algumas iterações necessarios para completar o trabalho
+
+- Precisei corrigir o arquivo de PRD que tinham itens referente ao FDD como cenarios de testes por exemplo.  
+- Para o FDD a primeira versao tinha ficado muito superficial e fui complementando.
+- Criar as skills foram um desafio para a validacao dos documentos que foram entregues, para garantir as completudes necessarias
+   
     
 
 
